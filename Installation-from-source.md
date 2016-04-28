@@ -12,7 +12,7 @@ Resydes depends on the ehribranch clone of the [resync library](https://github.c
 
 Clone to tour local git repository:
 
-`# git clone https://github.com/EHRI/resydes.git`
+`# git clone https://github.com/EHRI/resydes.git`   
 
 A single test can be run from the command line:
 
