@@ -16,5 +16,5 @@ Clone to tour local git repository:
 
 A single test can be run from the command line:
 
-`# cd resydes/des/test/
-# PYTHONPATH=../../ python3 test_config.py`
+`# cd resydes/des/test/`
+`# PYTHONPATH=../../ python3 test_config.py`
