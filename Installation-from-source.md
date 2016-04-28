@@ -10,7 +10,7 @@ Resydes depends on the ehribranch clone of the [resync library](https://github.c
 
 ## Installation
 
-Clone to tour local git repository:
+Clone to your local git repository:
 
 `# git clone https://github.com/EHRI/resydes.git`   
 
