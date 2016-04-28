@@ -1,5 +1,3 @@
-# Installation from source
-
 ## Prerequisites
 
 Resydes runs under **Python 3**.
