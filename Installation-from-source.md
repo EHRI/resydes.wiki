@@ -1,4 +1,4 @@
-## Prerequisites
+### Prerequisites
 
 Resydes runs under **Python 3**.
 
@@ -6,7 +6,7 @@ Resydes depends on the ehribranch clone of the [resync library](https://github.c
 
 `# git clone -b ehribranch https://github.com/EHRI/resync.git`
 
-## Installation
+### Installation
 
 Clone to your local git repository:
 
