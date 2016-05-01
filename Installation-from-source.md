@@ -17,6 +17,7 @@ Clone `resydes` to your local git repository:
 A single test can be run from the command line:
 
     # cd resydes/des/test/
+    # mkdir logs
     # PYTHONPATH=../../ python3 test_config.py
 
 The main class `DesRunner` can be started from a Python3 console.
