@@ -1,6 +1,6 @@
 ### Prerequisites
 
-Resydes runs under **Python 3**.
+Resydes runs under **Python 3.4** and higher.
 
 Resydes depends on the ehribranch-clone of the [resync library](https://github.com/resync/resync)
 
