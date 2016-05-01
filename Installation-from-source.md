@@ -10,7 +10,13 @@ Resydes depends on the ehribranch-clone of the [resync library](https://github.c
 
 Clone `resydes` to your local git repository:
 
-`# git clone https://github.com/EHRI/resydes.git`   
+`# git clone https://github.com/EHRI/resydes.git`  
+
+### The (usual) Python Miss Match
+
+    # pip install requests
+    # pip install django-tastypie
+    # pip install python-dateutil
 
 ### Running from command line
 
